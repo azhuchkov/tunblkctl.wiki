@@ -1,19 +1,19 @@
-# NAME
+## NAME
 
 tunblkctl - command-line frontend for Tunnelblick.
 
-# SYNOPSIS
+## SYNOPSIS
 
 **tunblkctl** \<COMMAND\> \[OPTIONS...\] \[ARGS...\]
 
-# DESCRIPTION
+## DESCRIPTION
 
 **tunblkctl** is a command-line interface that facilitates the execution
 of common VPN management operations for Tunnelblick. This tool is
 particularly useful for scripting, automation of testing scenarios, or
 any situation where a command-line interface is preferable or required.
 
-# COMMANDS
+## COMMANDS
 
 **list\|ls**  
 Enumerates installed VPN configurations. Formats names in columns when
@@ -37,7 +37,7 @@ connections are subject to shut down.
 Forces Tunnelblick to shut down all active VPN connections and then
 quit.
 
-# ENVIRONMENT
+## ENVIRONMENT
 
 **TUNBLKCTL_DIVIDER**  
 By default, formatted traffic statistics is printed using powers of 2
@@ -51,15 +51,15 @@ Set to "on" to enable verbose output from the internals of
 **TUNBLKCTL_EXT**  
 Set to "on" to enable additional column AUTOCONNECT in status reports.
 
-# AUTHOR
+## AUTHOR
 
 Andrey Zhuchkov
 
-# VERSION
+## VERSION
 
 0.3.0.alpha
 
-# BUGS
+## BUGS
 
 This version should be considered as an early preview, and so unstable
 (including API).
