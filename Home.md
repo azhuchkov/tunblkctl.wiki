@@ -1,1 +1,1 @@
-Read the [User Manual](User-Manual).
+Discover the [User Manual](User-Manual).
