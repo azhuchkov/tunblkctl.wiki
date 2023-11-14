@@ -1,1 +1,1 @@
-Welcome to the tunblkctl wiki!
+Read the [User Manual](User-Manual).
