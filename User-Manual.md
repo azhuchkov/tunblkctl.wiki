@@ -15,41 +15,38 @@ any situation where a command-line interface is preferable or required.
 
 ## COMMANDS
 
-**list\|ls**  
+**list, ls**
 Enumerates installed VPN configurations. Formats names in columns when
 output is a tty; otherwise, it uses a line-per-config approach.
 
-**status\|st \[--strip\|--no-strip\]**  
+**status, st \[--strip\|--no-strip\]**
 Displays a table with VPN configurations, their statuses, and traffic
 statistics. Depending on the output destination (tty or not) formats
 table or skips formatting, which can be also controlled by the options
 above.
 
-**connect\|con \[--wait\] \<VPN\>**  
+**connect, con \[--wait\] \<VPN\>**
 Establishes a new VPN connection. The **--wait** option blocks command
 completion until the connection is up (or down).
 
-**disconnect\|dis \[VPN\]**  
+**disconnect, dis \[VPN\]**
 Shuts down VPN connection. If no VPN is specified, all the established
 connections are subject to shut down.
 
-**quit\|q**  
+**quit, q**
 Forces Tunnelblick to shut down all active VPN connections and then
 quit.
 
 ## ENVIRONMENT
 
-**TUNBLKCTL_DIVIDER**  
+**TUNBLKCTL_SI_MODE**
 By default, formatted traffic statistics is printed using powers of 2
 (kibi-, mebi-, ...). To use powers of 10 (kilo-, mega-) this variable
-should be set to 1000.
+should be set to 'on'.
 
-**TUNBLKCTL_DEBUG**  
-Set to "on" to enable verbose output from the internals of
+**TUNBLKCTL_DEBUG**
+Set to 'on' to enable verbose output from the internals of
 **tunblkctl**.
-
-**TUNBLKCTL_EXT**  
-Set to "on" to enable additional column AUTOCONNECT in status reports.
 
 ## AUTHOR
 
@@ -57,9 +54,9 @@ Andrey Zhuchkov
 
 ## VERSION
 
-0.3.0.alpha
+0.4.0
 
-## BUGS
+# BUGS
 
-This version should be considered as an early preview, and so unstable
-(including API).
+The fractional part of traffic volumes may contain a rounding error of
+.01 in certain instances.
